@@ -38,3 +38,18 @@ figures/
 # ---- Secrets ----
 .env
 *.key
+
+# Raw datasets (DO NOT COMMIT)
+data/raw/
+data/raw/**
+
+# Optional: large ECG files
+*.dat
+*.hea
+*.atr
+
+# Python venv
+.venv/
+
+# Outputs (optional — 모델 결과만 남기고 싶으면 주석)
+outputs/
