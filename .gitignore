@@ -1,0 +1,40 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+pip-wheel-metadata/
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+
+# ---- OS / Editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ---- Data (keep zip/raw out of git) ----
+data/raw/
+data/processed/
+*.zip
+
+# ---- Outputs ----
+outputs/
+results/
+logs/
+models/
+figures/
+*.png
+*.jpg
+*.pdf
+
+# ---- Secrets ----
+.env
+*.key
